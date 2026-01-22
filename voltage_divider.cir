@@ -1,0 +1,14 @@
+* Simple Voltage Divider (Transient 0..100ms)
+* V1 provides 10 V DC. R1 and R2 are 1k each. Output at node N002.
+V1 N001 0 DC 10
+R1 N001 N002 1k
+R2 N002 0 1k
+
+.tran 0 100ms
+*.op
+.control
+run
+plot V(N002)
+.endc
+
+.end
